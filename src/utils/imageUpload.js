@@ -30,7 +30,7 @@ export const uploadImage = async (file) => {
   formData.append("image", file);
 
   // Build URL with query params
-  const url = `${uploadUrl}key=${apiKey}`;
+  const url = `${uploadUrl}?key=${apiKey}`;
 
   try {
     const response = await axios.post(url, formData, {
